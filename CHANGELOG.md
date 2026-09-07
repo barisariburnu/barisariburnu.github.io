@@ -1,5 +1,25 @@
 # Değişiklik Günlüğü
 
+## [2026-09-07]
+
+### Eklendi
+
+- Vyntra Player için `/projects/vyntra-app/` tanıtım/destek ve
+  `/projects/vyntra-app/privacy/` gizlilik sayfaları eklendi. Mevcut yasal sayfa
+  stilleri yeniden kullanıldı; KUVVET sayfaları değiştirilmedi.
+- Vyntra'nın cihazdaki verileri, kaynak sağlayıcılarına doğrudan bağlantıları,
+  Google reklam/rıza ve Play satın alma entegrasyonları açıklandı. Destek adresi
+  kullanıcı tarafından sağlanan `support@barisariburnu.com.tr` olarak belirtildi.
+- Mevcut `public/app-ads.txt` kaydının Vyntra ile aynı AdMob yayıncısını içerdiği
+  doğrulandı; dosyaya yinelenen kayıt eklenmedi.
+
+### Doğrulama
+
+- `bun install --frozen-lockfile` ve `bun run build` başarılı; 16 statik sayfa üretildi.
+- İki yeni Vyntra `index.html` çıktısı mevcut. `out/app-ads.txt`, kaynak dosyasıyla
+  birebir aynı; `git diff --check` temiz.
+- Yayından sonra sayfaların ve kök app-ads.txt dosyasının HTTP yanıtları kontrol edilecektir.
+
 ## [2026-08-31]
 
 ### Değiştirildi
