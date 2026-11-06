@@ -1,5 +1,23 @@
 # Değişiklik Günlüğü
 
+## [2026-11-06]
+
+### Eklendi
+
+- KPSS Mini web/gizlilik dosyaları `public/kpss-mini/` altına taşındı.
+  `/kpss-mini/`, `/kpss-mini/index.html`, `/kpss-mini/PRIVACY_POLICY.md`
+  ve `/kpss-mini/app-ads.txt` yolları korundu. Uygulama deposu özel yapılırken
+  herkese açık sayfalar bu depodan sunulacak.
+- Kök `public/app-ads.txt` kaydı aynı yayıncıyı içerdiğinden değiştirilmedi.
+  KUVVET, Vyntra ve diğer uygulama sayfaları korundu. Kaynak kodu, kart
+  JSON'ları, editoryal incelemeler veya imzalama dosyaları bu depoya alınmadı.
+
+### Doğrulama
+
+- `bun install --frozen-lockfile` ve `bun run build` başarılı; mevcut 16
+  Next.js sayfası ile KPSS statik dosyaları üretildi. Üç KPSS çıktısının
+  kaynaklarla birebir eşliği ve diğer uygulama sayfalarının korunması
+  kontrol edildi. `git diff --check` temiz; yayın sonrası HTTP doğrulanır.
 ## [2026-09-07]
 
 ### Eklendi
