@@ -1,5 +1,9 @@
 # Değişiklik Günlüğü
 
+## 2026-11-06 — KPSS content service privacy
+
+- Updated only KPSS privacy HTML/Markdown for protected Cloudflare content delivery and Play Integrity. Existing URLs and other app pages are preserved; no question archive or server credentials are included.
+
 ## [2026-11-06]
 
 ### Eklendi

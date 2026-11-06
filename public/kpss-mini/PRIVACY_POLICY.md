@@ -1,6 +1,6 @@
 # KPSS Mini Gizlilik Politikası
 
-Son güncelleme: 11 Ağustos 2026
+Son güncelleme: 6 Kasım 2026
 
 KPSS Mini, `gearapps` tarafından geliştirilen bağımsız bir eğitim
 uygulamasıdır. Uygulama ÖSYM'yi veya başka bir kamu kurumunu temsil etmez.
@@ -28,6 +28,12 @@ Soru güncellemeleri etkin olduğunda Android uygulaması içerik sürümünü i
 uygulama kurulumu ve cihaz bütünlüğü doğrulanır. İçerik servisine paket sürümü
 ve doğrulama belirteci gönderilir. Çalışma ilerlemesi bu isteğe eklenmez.
 [Play Integrity](https://developer.android.com/google/play/integrity/overview)
+
+İçerik servisi Cloudflare Workers altyapısında sunulur. Bağlantı kurulurken
+IP adresi ve ağ isteğine ait teknik bilgiler hizmetin sunulması ve güvenliği
+için Cloudflare tarafından işlenebilir. Soru paketleri özel depoda tutulur;
+çalışma ilerlemesi içerik hizmetine gönderilmez.
+[Cloudflare Gizlilik Politikası](https://www.cloudflare.com/privacypolicy/)
 
 ## Reklam ve Google Mobile Ads
 
