@@ -4,15 +4,15 @@ import styles from "@/styles/KuvvetLegal.module.css";
 const ChannelPublishingPage = () => (
   <article className={styles.container}>
     <div className={styles.eyebrow}>Desktop tool</div>
-    <h1 className={styles.title}>Kanal Yayın Yönetimi</h1>
+    <h1 className={styles.title}>Barış Arıburnu Kanal Yayın Yönetimi</h1>
     <p className={styles.updated}>Video publishing for authorized YouTube channels</p>
 
     <section className={styles.section}>
       <h2>About the tool</h2>
       <p>
-        Kanal Yayın Yönetimi uploads videos prepared on the channel owner&apos;s computer.
+        Barış Arıburnu Kanal Yayın Yönetimi uploads videos prepared on the channel owner&apos;s computer.
         It supports Matchday Arcade and other YouTube channels that the owner connects
-        individually. Google&apos;s consent screen identifies the app as Ayetlerden Hikayeler.
+        individually.
       </p>
     </section>
     <section className={styles.section}>
@@ -32,7 +32,7 @@ const ChannelPublishingPage = () => (
 );
 
 export async function getStaticProps() {
-  return { props: { title: "Kanal Yayın Yönetimi" } };
+  return { props: { title: "Barış Arıburnu Kanal Yayın Yönetimi" } };
 }
 
 export default ChannelPublishingPage;

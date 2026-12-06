@@ -3,15 +3,14 @@ import styles from "@/styles/KuvvetLegal.module.css";
 
 const ChannelPublishingPrivacyPage = () => (
   <article className={styles.container}>
-    <div className={styles.eyebrow}>Kanal Yayın Yönetimi</div>
+    <div className={styles.eyebrow}>Barış Arıburnu Kanal Yayın Yönetimi</div>
     <h1 className={styles.title}>Privacy Policy</h1>
 
     <section className={styles.section}>
       <h2>Scope</h2>
       <p>
-        This policy covers <Link href="/projects/kanal-yayin-yonetimi/">Kanal Yayın Yönetimi</Link>,
-        the desktop tool identified as Ayetlerden Hikayeler on the Google consent screen.
-        The tool uses YouTube API Services to upload videos to the channels their owner authorizes.
+        This policy covers <Link href="/projects/kanal-yayin-yonetimi/">Barış Arıburnu Kanal Yayın Yönetimi</Link>,
+        a desktop tool that uses YouTube API Services to upload videos to channels their owner authorizes.
       </p>
     </section>
     <section className={styles.section}>
@@ -59,7 +58,7 @@ const ChannelPublishingPrivacyPage = () => (
 );
 
 export async function getStaticProps() {
-  return { props: { title: "Kanal Yayın Yönetimi Privacy Policy" } };
+  return { props: { title: "Barış Arıburnu Kanal Yayın Yönetimi Privacy Policy" } };
 }
 
 export default ChannelPublishingPrivacyPage;

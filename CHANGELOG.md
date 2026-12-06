@@ -5,6 +5,7 @@
 - Ortak YouTube yükleyicisi için mevcut portföy tasarımını kullanan tanıtım ve gizlilik sayfaları eklendi.
 - Google Search Console alan adı doğrulaması için ana sayfanın başlık bölümüne doğrulama etiketi eklendi.
 - GitHub API geçerli profil veya depo verisi döndürmediğinde GitHub sayfasının statik derlemeyi durdurması engellendi.
+- Google marka incelemesi için tanıtım ve gizlilik sayfalarında Barış Arıburnu Kanal Yayın Yönetimi adı kullanıldı.
 
 ## 2026-11-06 — KPSS content service privacy
 
