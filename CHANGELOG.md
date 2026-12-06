@@ -1,5 +1,10 @@
 # Değişiklik Günlüğü
 
+## 2026-12-06 — Kanal Yayın Yönetimi
+
+- Ortak YouTube yükleyicisi için mevcut portföy tasarımını kullanan tanıtım ve gizlilik sayfaları eklendi.
+- Google Search Console alan adı doğrulaması için ana sayfanın başlık bölümüne doğrulama etiketi eklendi.
+
 ## 2026-11-06 — KPSS content service privacy
 
 - Updated only KPSS privacy HTML/Markdown for protected Cloudflare content delivery and Play Integrity. Existing URLs and other app pages are preserved; no question archive or server credentials are included.

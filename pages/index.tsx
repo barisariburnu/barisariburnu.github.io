@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Head from "next/head";
 import Link from "next/link";
 import { VscArrowRight } from "react-icons/vsc";
 
@@ -45,6 +46,12 @@ export default function HomePage() {
 
   return (
     <div className={styles.heroLayout}>
+      <Head>
+        <meta
+          name="google-site-verification"
+          content="7zAGcsbr1ZECT9Bg3tJg30eWNlqVDBR5HoRpTuLsajQ"
+        />
+      </Head>
       <div className={styles.container}>
         <div className={styles.codeSection}>
           <div className={styles.codeContainer}>
